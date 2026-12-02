@@ -26,6 +26,10 @@ Mitsubishi Colt Ralliart Version-R (`Z27AG`) project: 1.5L turbo (`4G15T`) CAD m
 - **Fuel Pump**: `AEM` high-flow in-tank fuel pump
 - **Exhaust**: Decatted OEM downpipe and OEM exhaust piping routed to a rear muffler
 
+### Cooling
+
+- **Radiator**: Upgraded dual-core radiator
+
 ### ECU & Tuning Tooling
 
 - **Interface**: `Tactrix OpenPort 2.0`
@@ -95,6 +99,10 @@ Mitsubishi Colt Ralliart Version-R (`Z27AG`) project: 1.5L turbo (`4G15T`) CAD m
 :::
 
 ---
+
+## References
+
+- [turbocolt.com](http://turbocolt.com/): reference site for this build
 
 ## Layout
 
