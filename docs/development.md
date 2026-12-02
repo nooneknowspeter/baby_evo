@@ -7,9 +7,9 @@ directory provides Zig, FreeCAD, OrcaSlicer, Quarto, and the formatting tools.
 
 Available devshells:
 
-- `nix develop` — default: everything (CAD, docs, formatting)
-- `nix develop .#docs` — docs toolchain only (Quarto + pandoc)
-- `nix develop .#fmt` — formatters only
+- `nix develop`: everything (CAD, docs, formatting)
+- `nix develop .#docs`: docs toolchain only (Quarto + pandoc)
+- `nix develop .#fmt`: formatters only
 
 ## Tasks
 
