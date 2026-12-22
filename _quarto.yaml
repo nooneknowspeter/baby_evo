@@ -4,6 +4,9 @@ project:
   render:
     - index.qmd
     - docs/*.md
+  resources:
+    - bin/export/**/*.stl
+    - bin/export/**/*.3mf
   preview:
     host: 0.0.0.0
     port: 6660
@@ -19,6 +22,7 @@ website:
       - index.qmd
       - section: Documentation
         contents:
+          - docs/parts.md
           - docs/development.md
   bread-crumbs: true
   page-navigation: true
