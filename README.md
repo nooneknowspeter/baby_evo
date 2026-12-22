@@ -20,11 +20,11 @@ Mitsubishi Colt Ralliart Version-R (`Z27AG`) project: 1.5L turbo (`4G15T`) CAD m
 
 - **Turbocharger**: Stock Mitsubishi `TF035`
 - **Intercooler**: Aftermarket Front-Mount Intercooler (`FMIC`) with custom M8 mounting hardware
-- **Intake**: `Blitz` high-flow air filter
+- **Intake**: `Blitz Racing` panel air filter (stock airbox)
 - **Boost Control**: 3-port electronic boost control solenoid
 - **Fuel Injectors**: Subaru `WRX` injectors
 - **Fuel Pump**: `AEM` high-flow in-tank fuel pump
-- **Exhaust**: Decatted OEM downpipe and OEM exhaust piping routed to a rear muffler
+- **Exhaust**: Decatted OEM downpipe and OEM exhaust piping routed to a rear muffler (3-inch turbo-back piping on hand, pending install)
 
 ### Cooling
 
@@ -33,6 +33,7 @@ Mitsubishi Colt Ralliart Version-R (`Z27AG`) project: 1.5L turbo (`4G15T`) CAD m
 ### ECU & Tuning Tooling
 
 - **Interface**: `Tactrix OpenPort 2.0`
+- **Calibration**: Custom tuned ROM, currently flashed and running
 - **Calibration & Logging**: `EcuFlash` and `EvoScan`
 - **Binary Analysis**: Reverse engineering and ROM disassembly via `Ghidra` and `xxd`
 
@@ -45,6 +46,7 @@ Mitsubishi Colt Ralliart Version-R (`Z27AG`) project: 1.5L turbo (`4G15T`) CAD m
 
 ### Drivetrain & Interior Controls
 
+- **Clutch**: Brand new `Sachs` clutch disc and pressure plate
 - **Shifter Linkage**: OEM Getrag `F5MGA` shifter cage refreshed with added shim washers, E-clip tensioning, and synthetic silicone grease on the pivot cup
 - **Service & Body**: Engine bay detailing completed; custom hood release cable fabricated
 
@@ -74,8 +76,9 @@ Mitsubishi Colt Ralliart Version-R (`Z27AG`) project: 1.5L turbo (`4G15T`) CAD m
 
 - **Engine Internals**: Forged internals (`4G15T` pistons and connecting rods)
 - **Turbocharger**: Hybrid turbo upgrade pairing a `TD04` compressor side with a `TF035` exhaust side
-- **Exhaust Manifold**: Direct bolt-in `TF035`-flange tubular headers
-- **Exhaust System**: Full 3-inch turbo-back exhaust system featuring a resonator, rear muffler, and integrated wideband `O2` sensor bung/controller
+- **Exhaust Manifold**: Aftermarket direct bolt-in `TF035`-flange tubular headers (stock manifold for now)
+- **Boost Hardware**: Dual-port blow-off valve and upgraded wastegate actuator
+- **Exhaust System**: Install the 3-inch turbo-back exhaust system (piping on hand) with a resonator, rear muffler, and integrated wideband `O2` sensor bung/controller
 
 ### Phase 4: Exterior & OEM+ JDM Restoration
 
